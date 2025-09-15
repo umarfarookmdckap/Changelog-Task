@@ -1,0 +1,121 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: rgb(32, 31, 31);
+    color: rgb(0, 0, 0);
+    display: flex;
+    justify-content: center;
+    padding: 40px 20px;
+}
+
+.container {
+    background-color: #000000;
+    padding: 40px;
+    border-radius: 12px;
+    max-width: 600px;
+    width: 100%;
+    position: relative;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.6);
+}
+
+
+
+h1 {
+    color: rgb(241, 4, 170);
+    text-align: center;
+    margin-bottom: 10px;
+    font-size: 28px;
+}
+
+.subtitle {
+    text-align: center;
+    margin-bottom: 40px;
+    font-size: 14px;
+    color: #ffffff;
+}
+
+
+.timeline::before {
+    content: '';
+    position: absolute;
+    top: 10;
+    bottom: 30;
+    left: 50%;
+    width: 4px;
+    height: 680px;
+    background-color: #c8ff00;
+    transform: translateX(-50%);
+}
+
+.timeline-item {
+    position: relative;
+    width: 100%;
+    margin: 30px 0;
+}
+
+.timeline-item .content {
+    width: 46%;
+    background-color: #00eece;
+    padding: 15px 20px;
+    border-radius: 8px;
+    position: relative;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.3);
+}
+
+.timeline-item .content:hover {
+  transform: scale(1.0) rotate(360deg);
+  transition: 1s;
+  cursor: pointer;
+}
+
+
+
+.timeline-item.left .content {
+    margin-left: 0;
+    margin-right: auto;
+    text-align: right;
+}
+
+.timeline-item.right .content {
+    margin-right: 0;
+    margin-left: auto;
+    text-align: left;
+}
+
+.timeline-item::after {
+    content: '';
+    position: absolute;
+    top: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 14px;
+    height: 14px;
+    background-color: #ff00ea;
+    border: 5px solid #48ff00;
+    border-radius: 50%;
+    z-index: 2;
+}
+
+.button-container {
+    text-align: center;
+    margin-top: 40px;
+}
+
+.btn {
+    padding: 10px 20px;
+    background-color: #7f5af0;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background-color: #6847db;
+}
